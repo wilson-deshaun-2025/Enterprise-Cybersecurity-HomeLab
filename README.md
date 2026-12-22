@@ -165,7 +165,7 @@ This exercise demonstrated how Windows authentication activity can be collected,
 
 ### Authentication Detection Evidence
 
-![Wazuh Failed Login Detection](screenshots/AD-Failed-Login-Detection-Wazuh.png)
+![Active Directory Failed Login Detection in Wazuh](screenshots/AD-Failed-Login-Detection-Wazuh.png)
 
 ## Network Segmentation Validation
 
@@ -185,7 +185,7 @@ Kali Linux was connected to the isolated network.
 
 Testing verified that Kali could access the internet and resolve DNS queries while direct HTTPS communication to Wazuh was unsuccessful.
 
-![Kali Network Isolation](screenshots/Kali-Network-Isolation-Test.png)
+![Kali Linux Network Isolation Test](screenshots/Kali-Network-Isolation-Test.png)
 
 ### ADLAB Firewall Validation
 
@@ -198,13 +198,13 @@ Windows Server was used to test approved and restricted communication with Wazuh
 | Wazuh HTTPS TCP 443 | Blocked |
 | External HTTPS TCP 443 | Allowed |
 
-![ADLAB Firewall Validation](screenshots/ADLAB-Firewall-Segmentation-Test.png)
+![ADLAB Firewall Segmentation Test](screenshots/ADLAB-Firewall-Segmentation-Test.png)
 
 ### pfSense Firewall Logs
 
 pfSense firewall logs were used to identify traffic blocked by the ADLAB-to-LAN firewall policy.
 
-![pfSense Firewall Logs](screenshots/pfSense-Firewall-Block-Logs.png)
+![pfSense Firewall Block Logs](screenshots/pfSense-Firewall-Block-Logs.png)
 
 ## Troubleshooting and Lessons Learned
 
