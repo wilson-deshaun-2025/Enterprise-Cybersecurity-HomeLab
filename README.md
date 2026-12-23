@@ -24,6 +24,18 @@ The primary objectives of this project were to:
 - Investigate security events using centralized monitoring.
 - Validate firewall rules through connectivity testing and log analysis.
 
+## Technical Documentation
+
+The following documents provide detailed explanations of the lab's architecture, implementation, security controls, and investigations.
+
+| Documentation | Description |
+|---|---|
+| [Network Architecture](docs/network-architecture.md) | Virtual network topology and security zones |
+| [pfSense Configuration](docs/pfsense-configuration.md) | Firewall rules, routing, DHCP, and segmentation |
+| [Active Directory](docs/active-directory.md) | Windows Server 2025, domain services, and Group Policy |
+| [Wazuh Integration](docs/wazuh-integration.md) | SIEM deployment, agent enrollment, and event monitoring |
+| [Security Investigations](docs/security-investigations.md) | Authentication simulation and SOC investigation findings |
+
 ## Technologies Used
 
 | Technology | Purpose |
