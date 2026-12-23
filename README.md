@@ -206,6 +206,12 @@ pfSense firewall logs were used to identify traffic blocked by the ADLAB-to-LAN 
 
 ![pfSense Firewall Block Logs](screenshots/pfSense-Firewall-Block-Logs.png)
 
+### Network Topology Diagram
+
+The layout of nodes and connections in the home lab.
+
+[View the Network Architecture Diagram](docs/network-architecture.md)
+
 ## Troubleshooting and Lessons Learned
 
 Throughout this project, I encountered and resolved several challenges involving virtual networking, firewall configuration, and connectivity.
