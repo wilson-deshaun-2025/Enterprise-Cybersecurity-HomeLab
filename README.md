@@ -53,6 +53,10 @@ pfSense provides routing between these networks while enforcing firewall policie
 
 Specific firewall exceptions allow approved services, including Wazuh agent communication between ADLAB and the trusted LAN.
 
+### Network Topology Diagram
+
+View the [Network Architecture Diagram](docs/network-architecture.md) for a visual overview of the segmented environment.y
+
 ### Important Systems
 
 | System | IP Address | Role |
@@ -205,12 +209,6 @@ Windows Server was used to test approved and restricted communication with Wazuh
 pfSense firewall logs were used to identify traffic blocked by the ADLAB-to-LAN firewall policy.
 
 ![pfSense Firewall Block Logs](screenshots/pfSense-Firewall-Block-Logs.png)
-
-### Network Topology Diagram
-
-The layout of nodes and connections in the home lab.
-
-[View the Network Architecture Diagram](docs/network-architecture.md)
 
 ## Troubleshooting and Lessons Learned
 
